@@ -1,0 +1,157 @@
+/* === Global Styles === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f2f7ff, #dbe7ff);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  background-color: #1e88e5;
+  color: white;
+  width: 100%;
+  padding: 1.5rem 0;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+main {
+  width: 90%;
+  max-width: 900px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* === Section Styles === */
+section {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+  margin-bottom: 1rem;
+  color: #1e88e5;
+  border-bottom: 2px solid #1e88e5;
+  padding-bottom: 0.5rem;
+  font-size: 1.3rem;
+}
+
+/* === Form Styles === */
+form div {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+  outline: none;
+  border-color: #1e88e5;
+  box-shadow: 0 0 5px rgba(30, 136, 229, 0.3);
+}
+
+input[type="checkbox"] {
+  transform: scale(1.2);
+}
+
+button {
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #1565c0;
+  transform: scale(1.05);
+}
+
+/* === Book Item Styles === */
+#incompleteBookList,
+#completeBookList {
+  display: grid;
+  gap: 1rem;
+}
+
+[data-testid="bookItem"] {
+  background-color: #f9fbff;
+  border: 1.5px solid #e3e8f0;
+  border-radius: 10px;
+  padding: 1rem;
+  transition: all 0.3s ease;
+}
+
+[data-testid="bookItem"]:hover {
+  box-shadow: 0 4px 10px rgba(30, 136, 229, 0.2);
+  transform: translateY(-3px);
+}
+
+[data-testid="bookItemTitle"] {
+  font-size: 1.2rem;
+  color: #1e88e5;
+  margin-bottom: 0.5rem;
+}
+
+[data-testid="bookItemAuthor"],
+[data-testid="bookItemYear"] {
+  color: #555;
+  margin-bottom: 0.3rem;
+  font-size: 0.95rem;
+}
+
+[data-testid="bookItem"] div {
+  margin-top: 0.8rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* === Responsive Design === */
+@media (max-width: 600px) {
+  main {
+    width: 95%;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  [data-testid="bookItem"] div {
+    flex-direction: column;
+  }
+}
